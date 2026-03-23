@@ -1,0 +1,38 @@
+{
+  "name": "dead-code-detector",
+  "displayName": "dead-code-detector",
+  "description": "Detect dead code in Python and Java",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "main": "./out/extension.js",
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "deadcode.scanWorkspace",
+        "title": "Scan Dead Code in Workspace"
+      },
+      {
+        "command": "deadcode.showReport",
+        "title": "Show Dead Code Report"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/vscode": "^1.110.0",
+    "typescript": "^5.9.3"
+  }
+}
